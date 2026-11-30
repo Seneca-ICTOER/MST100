@@ -45,7 +45,9 @@ You may be able to run this course on your own laptop but there are a few import
 First, you will need a fairly beefy computer to do this course. Microsoft operating systems and the VMware virtualization software used to run them in this course are quite resource intensive. It is recommended that you have the following minimum specs:
 
 CPU: a 12th Gen i7-12700 or better
+
 RAM: 32GB or more
+
 Disk Space: 500GB or more
 
 You may be able to use something with lower specs but the further away from these minimums you go the more risk there will be for crashing and/or lock ups. YOU HAVE BEEN WARNED!
@@ -71,6 +73,13 @@ You are allowed a one-sided sheet for Test 1 and Test 2.
 You are allowed a two-sided sheet for the Test 3.
 
 ## Evaluation
+
+Please note that there are two specific requirements for passing MST100:
+
+- Students must achieve a 50% average across all marked items in the course
+- Students must achieve a 50% average across all 3 tests in the course
+
+### Detailed Grade Breakdown
 
 | **Evaluation** | **Marks** |
 | -------------- | --------- |

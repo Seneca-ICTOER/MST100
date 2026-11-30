@@ -49,7 +49,7 @@ description: Weekly Schedule for MST100
 | :----- | :--------- |
 | Test 1 | 10%        |
 
-## READING WEEK
+## -------------READING WEEK--------------
 
 ## Week 8
 
@@ -83,9 +83,9 @@ description: Weekly Schedule for MST100
 
 ## Week 13
 
-| Topic                                         | Evaluation |
-| :-------------------------------------------- | :--------- |
-| Test 3 Review / Lab Catchup / Assignment Work |            |
+| Topic                       | Evaluation               |
+| :-------------------------- | :----------------------- |
+| Test 3 Review / Lab Catchup | Lab Assignment Worth 20% |
 
 ## Week 14
 

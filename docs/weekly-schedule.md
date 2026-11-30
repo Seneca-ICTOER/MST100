@@ -45,50 +45,50 @@ description: Weekly Schedule for MST100
 
 ## Week 7
 
-| Topic  | References | Evaluation |
-| :----- | :--------- | :--------- |
-| Test 1 |            | 10%        |
+| Topic  | Evaluation |
+| :----- | :--------- |
+| Test 1 | 10%        |
 
 ## READING WEEK
 
 ## Week 8
 
-| Topic        | References | Evaluation                                  |
-| :----------- | :--------- | :------------------------------------------ |
-| Powershell I |            | [Lab6](Labs/lab6.md) Worth 2% (Due Week 13) |
+| Topic        | Evaluation                    |
+| :----------- | :---------------------------- |
+| Powershell I | [Lab6](Labs/lab6.md) Worth 2% |
 
 ## Week 9
 
-| Topic         | References | Evaluation                                   |
-| :------------ | :--------- | :------------------------------------------- |
-| Powershell II |            | [Lab 7](Labs/lab7.md) Worth 2% (Due Week 13) |
+| Topic         | Evaluation                     |
+| :------------ | :----------------------------- |
+| Powershell II | [Lab 7](Labs/lab7.md) Worth 2% |
 
 ## Week 10
 
-| Topic  | References | Evaluation |
-| :----- | :--------- | :--------- |
-| Test 2 |            | Worth 10%  |
+| Topic  | Evaluation |
+| :----- | :--------- |
+| Test 2 | Worth 10%  |
 
 ## Week 11
 
-| Topic                  | References | Evaluation                                   |
-| :--------------------- | :--------- | :------------------------------------------- |
-| Local Users and Groups |            | [Lab 8](Labs/lab8.md) Worth 2% (Due Week 13) |
+| Topic                  | Evaluation                     |
+| :--------------------- | :----------------------------- |
+| Local Users and Groups | [Lab 8](Labs/lab8.md) Worth 2% |
 
 ## Week 12
 
-| Topic            | References | Evaluation                                   |
-| :--------------- | :--------- | :------------------------------------------- |
-| Active Directory |            | [Lab 9](Labs/lab9.md) Worth 2% (Due Week 13) |
+| Topic            | Evaluation                     |
+| :--------------- | :----------------------------- |
+| Active Directory | [Lab 9](Labs/lab9.md) Worth 2% |
 
 ## Week 13
 
-| Topic                           | References | Evaluation |
-| :------------------------------ | :--------- | :--------- |
-| Review / Assignment Work period |            |            |
+| Topic                                         | Evaluation |
+| :-------------------------------------------- | :--------- |
+| Test 3 Review / Lab Catchup / Assignment Work |            |
 
 ## Week 14
 
-| Topic  | References | Evaluation |
-| :----- | :--------- | :--------- |
-| Test 3 |            | 20%        |
+| Topic  | Evaluation |
+| :----- | :--------- |
+| Test 3 | 20%        |

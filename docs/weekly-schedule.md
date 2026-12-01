@@ -49,7 +49,7 @@ description: Weekly Schedule for MST100
 | :----- | :--------- |
 | Test 1 | 10%        |
 
-## -------------READING WEEK--------------
+## ---------------------READING WEEK---------------------------
 
 ## Week 8
 

@@ -31,7 +31,7 @@ In this investigation, you will install all 3 virutual machines using VMWare Wor
 3. Double check that the directories you created in lab 1 are there.
 4. Open VMWare Workstation Pro from the desktop.
 
-### Part 1-1: Installing Windows Server 2025 Datacenter (GUI)
+### Part 1: Installing Windows Server 2025 Datacenter (GUI)
 
 In this part, you will install Windows Server 2025 Datacenter with a GUI.
 
@@ -56,7 +56,7 @@ In this part, you will install Windows Server 2025 Datacenter with a GUI.
 18. From here, most of the installation will be automatic. The VM will restart several times during the installation.
 19. Eventually you will land on the Windows Server 2025 desktop and VMWare Tools will auto-install. When it is finished, it will ask you to restart the system. Click "Yes" and your VM will reboot.
 
-### Part 1-2: Windows Server 2025 GUI Post-Installation Tasks
+### Part 2: Windows Server 2025 GUI Post-Installation Tasks
 
 Now that our Server1 is installed, there are a few things we need to do to prepare it for our labs. We are going to ensure our Time Zone is correct and we are going to name our system appropriately. Then we are going to make sure our system is completely updated. FInally, we will confirm internet connectivity and download a better web browser.
 
@@ -88,7 +88,7 @@ Now that our Server1 is installed, there are a few things we need to do to prepa
 
 **Note:** During installations it is a good idea to only have one VM (the one you are installing) powered on at a time.
 
-### Part 2-1: Installing Windows Server 2025 Core (No GUI)
+### Part 3: Installing Windows Server 2025 Core (No GUI)
 
 Now we are going to install our second server, Server2. This installation will be very similar to the first, although the server will look quite different when we are done.
 
@@ -113,7 +113,7 @@ Now we are going to install our second server, Server2. This installation will b
 18. From here, most of the installation will be automatic. The VM will restart several times during the installation.
 19. Eventually you will land on the Windows Server 2025 Core config screen and VMWare Tools will auto-install. When it is finished, it will ask you to restart the system. Click "Yes" and your VM will reboot.
 
-### Part 2-2: Windows Server 2025 Core Post-Installation Tasks
+### Part 4: Windows Server 2025 Core Post-Installation Tasks
 
 Now that Server2 is installed we are going to perform the same post-installation tasks that we did on Server1. However, because this is the "Core" version of Windows Server 2025 there is no GUI and so our configurations will be done a little differently.
 
@@ -137,7 +137,7 @@ Now that Server2 is installed we are going to perform the same post-installation
 18. Repeat these steps until searching for all quality updates results in the "There are no applicable updates" message. Press "Enter" to return to the SConfig screen.
 19. Shut down Server2.
 
-### Part 3-1: Installing Windows 11 Education
+### Part 5: Installing Windows 11 Education
 
 In this part we are going to install our Client1 system which will be running Windows 11 Education. Unfortunately, Windows 11 does not have an Easy Install feature in VMWare so this installation will be a little more involved.
 
@@ -178,7 +178,7 @@ In this part we are going to install our Client1 system which will be running Wi
 31. Windows will then do some more updates. This may take some time and the system may reboot.
 32. When it is done with updating, you will land on the Windows 11 desktop.
 
-### Part 3-2: Post-installation Tasks for Windows 11
+### Part 6: Post-installation Tasks for Windows 11
 
 Now that our Client1 is installed, there are a few things we need to do to prepare it for our labs similar to what we did on Server1 and Server2.
 
@@ -215,7 +215,7 @@ The easiest way to to do this is as follows:
 
 1. Ensure all your VMs are shut down.
 2. Navigate to the directory on your hard drive where you are storing the VM directories (Server1, Server2, Client1).
-3. Right-click on each directory and "Compress to" >> "ZIP file". Compress them one at a time. Do not try to do 2 or all of them at once.
+3. Right-click on each directory and "Compress to" >> "ZIP file". Compress them one at a time. **Do not try to do 2 or all of them at once!** This will likely lock up your computer.
 
 This will likely take a long time as your VM files are fairly large. But when the compression is done, you will have a zipped (compressed) copy of each of your VM directories. You can then restore that backup should one of your VMs become corrupted or otherwise broken.
 

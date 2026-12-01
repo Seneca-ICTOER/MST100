@@ -82,11 +82,11 @@ In this investigation, you will install 3 new roles into Server1 and then remove
 
 You should now see the new roles you installed have been added as tiles in your Server Manager listed under "Roles and Server Groups". They will also appear in the top-left area of Server Manager listed under "Dashboard", "Local Server", and "All Servers".
 
-You will also may notice that these tiles are all coloured red. This is because they have not been finalized because we have not rebooted.
+You will may also notice that these tiles are all coloured red. This may occur because we have not rebooted.
 
 Regardless of their colour, reboot your Server1.
 
-When the server and Server Manager come back up, wait a moment and you will see your new Roles appear as tiles once again but now with green accents to show they are ready to go. We will leave them for now but we will come back to DNS and IIS in lab 4.
+When the server and Server Manager come back up, wait a moment and you will see your new Roles appear as tiles once again. They should all be coloured with green accents to show they are ready to go. We will leave them for now but we will come back to DNS and IIS in lab 4.
 
 **Screenshot 1: Take a screenshot showing the role tiles in Server Manager (DNS, IIS, Print Services)**
 

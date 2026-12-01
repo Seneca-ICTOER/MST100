@@ -17,7 +17,6 @@ This week's lab will cover the following:
   - Windows 11 ISO
   - Windows Server 2025 and Windows 11 Product License Keys
 - Establishing a networking scheme for our virtual machines
-- Using KVM to replicate physical network with a virtual one
 
 ## Lab 1 Notes
 
@@ -58,8 +57,9 @@ This part is similar to Part 1. We'll follow many of the same steps and download
 2. Go to: Education > Learning Resources > Software
 3. In the search field, type and enter: Windows 11 Education
 4. Download the ISO.
-5. Click on View Key to save your Windows 11 Education serial key in a secure text file.
-6. Reminder: Always store all serial keys in a secure location only you have access to.
+5. Click on View Key to save your Windows 11 Education serial key in the same text file you stored the first key.
+
+- Always store all serial keys in a secure location only you have access to.
 
 Do not lose this key and do NOT share it with anyone!
 

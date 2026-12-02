@@ -235,6 +235,40 @@ Start-Service -name Spooler
 
 **Screenshot 3: Take a screenshot showing that the Spooler service is Running**
 
+### Part 3: Using CDMLETs to perform basic directory tasks
+
+We can also use CMDLETs to replicate the basic directory structure manipulation we did in lab 5. We will do a couple quick examples.
+
+First, navigate to the root of your C: drive.
+
+Now, let's create a new directory. Run:
+
+```bash
+New-Item -Path "C:\Files" -ItemType Directory
+```
+
+Next we will try moving and copying files.
+
+Copy "file1.txt" from your "MyScripts" directory into the new "Files" directory:
+
+```bash
+Copy-Item -Path "C:\MyScripts\file1.txt" -Destination "C:\Files\file1.txt"
+```
+
+We can also move files. Let's move "file3.txt" into our new directory:
+
+```bash
+Move-Item -Path "C:\MyScripts\file3.txt" -Destination "C:\Files\file3.txt"
+```
+
+Lastly, let's delete the file we just moved:
+
+```bash
+Remove-Item -Path "C:\Files\file3.txt"
+```
+
+**Screenshot 4: Take a screenshot showing the contents of your "Files" directory**
+
 ## Investigation 3: Aliases
 
 Aliases are strings that reference CMDLETs. Powershell has several built-in aliases (including many Linux commands) to make it easier for people to get started with Powershell, even if they are used to different operating system.
@@ -287,7 +321,7 @@ gs -name Spooler
 
 You should get the status of the Spooler service.
 
-**Screenshot 4: Take a screenshot showing the Spooler status output coming from the "gs" alias**
+**Screenshot 5: Take a screenshot showing the Spooler status output coming from the "gs" alias**
 
 5. Now, close Powershell, open it again, and try running your "gs" alias again. What happened? You should be met with an error.
 
@@ -305,7 +339,7 @@ Get-Alias -Name gs
 
 This will show you what CMDLET the "gs" alias is mapped to.
 
-**Screenshot 5: Take a screenshot showing the "gs" alias mapped to the "Get-Service" CMDLET.**
+**Screenshot 6: Take a screenshot showing the "gs" alias mapped to the "Get-Service" CMDLET.**
 
 There are a few reasons why aliases are not permanent. In particular, we don't want old aliases hanging around when we start scripting as they can cause problems if we don't know they are there or if we forget what aliases have been set.
 
@@ -378,7 +412,7 @@ type $profile
 
 This will give you the contents of your profile file.
 
-**Screenshot 6: Take a screenshot of the output of "type $profile" which should have your alias entry.**
+**Screenshot 7: Take a screenshot of the output of "type $profile" which should have your alias entry.**
 
 ## Investigation 4: Understanding "Objects"
 
@@ -420,7 +454,7 @@ Get-ChildItem .\Test1.txt | Select-Object Name, Length
 Get-ChildItem .\Test1.txt | Select-Object CreationTime, LastAccessTime
 ```
 
-**Screenshot 7: Take a screenshot of the output of the previous two CMDLETs you just ran.**
+**Screenshot 8: Take a screenshot of the output of the previous two CMDLETs you just ran.**
 
 We are able to very easily pull specific information about our "Test1.txt" file because that information is already stored in an object that we can select. We don't have to manipulate the output to give us what we want, PowerShell has already done that for us before we even needed the information.
 
@@ -475,12 +509,12 @@ Get-Service | Where-Object Status -eq 'Running' | Select-Object Name, Status
 Get-Service | Where-Object Status -eq 'Running' | Select-Object DisplayName, Status
 ```
 
-**Screenshot 8: Take a screenshot of the output of the CMDLET you ran above.**
+**Screenshot 9: Take a screenshot of the output of the CMDLET you ran above.**
 
 The old Windows Command Line still has its uses. If you are copying or moving files or creating directory structure or examining one that already exists, the Windows Command line is a good tool to do so. But as soon as you get into more complex tasks or data parsing (which is primarily what you will be doing with PowerShell scripting that we will get to in Lab 7), PowerShell will always be the better option.
 
 ## Lab 6 Sign Off
 
-You should have 8 screenshots that you have been taking throughout this lab.
+You should have 9 screenshots that you have been taking throughout this lab.
 
-Put all 8 of these screenshots into a text document and upload it to the Lab 6 Submission page in Blackboard.
+Put all 9 of these screenshots into a text document and upload it to the Lab 6 Submission page in Blackboard.

@@ -20,7 +20,7 @@ This week's lab will cover the following:
 
 This lab is going to introduce you to some key configurations related to networking in Windows. It is important to understand that the network you are working in is _virtual_. All network traffic to and from your virtual machines flows through your host operating system which acts as a router, a DHCP server, and a NAT gateway all in one. While this allows all of our virtual machines to connect to the Internet (which we needed to install updates in lab 2), it also prevents us from treating our virtual network as an isolated network that we can fully control. As such, we will be changing the network configurations on our VMs from automatic (DHCP) to manual (static). This will allow us to set up some basic network services but it will also prevent our VMs from connecting to the Internet. You will want to make sure your VMs are fully up to date before proceeding with this lab.
 
-Investigation 2 of this lab will require you to have two VMs on at once. As was mentioned in lab 2, this may cause your VMs to slow down, stutter, freeze, and/or possibly crash from time to time. If it seems like a VM is freezing or locking up, be patient and give it some time. They will usually return to normal if given a minute or two.
+Investigation 2 of this lab will require you to have two VMs on at once. As was mentioned in lab 2, this may cause your VMs to slow down, stutter, freeze, and/or possibly crash from time to time. If it seems like a VM is freezing or locking up, be patient and give it some time. They will usually return to normal if given a few minutes.
 
 You will be asked to take screenshots along the way in this lab. It is easier to do so rather than having to go back at the end of the lab to take them. The criteria for some screenshots may not easily be replicated once you are at the end of the lab so be sure to take them when told to do so.
 
@@ -180,7 +180,7 @@ shutdown /r /t 0
 
 6. Shut down Server2.
 
-### Part 3: Addressing Client1
+### Part 4: Addressing Client1
 
 1. Power on and log in to Client1.
 2. Using the same instructions you used for Server1, give Client1 the following configurations:
@@ -359,7 +359,7 @@ You should be able to use your new webuser account to login to gain access to th
 
 ## Investigation 4: Connecting from Client1 to Server2 using RDP
 
-The last thing we are going to do is enable Remote Desktop on Server2 so that we can connect to it from our Client1 VM. This is very useful as we generally do not log in directly to Server Core machines. As a security measure, we stick to remote connecions.
+The last thing we are going to do is enable Remote Desktop on Server2 so that we can connect to it from our Client1 VM. This is very useful as we generally do not log in directly to Server Core machines. As a security measure, we stick to remote connections.
 
 1. Log into Server 2 and find "Remote desktop" on the Sconfig screen. It should be number 7. Enter "7".
 2. Enter "E" to enable it and then enter "2".

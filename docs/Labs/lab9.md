@@ -18,6 +18,17 @@ This week's lab will cover the following:
 
 ## Lab 9 Notes
 
+Active Directory (AD) is Microsoft's directory service for Windows networks. It acts as a centralized database that stores information about users, computers, printers, groups, and other network resources. It also manages authentication and authorization across an organization.
+
+Put simply, Active Directory allows IT administrators to:
+
+- Create and manage user accounts in one place
+- Control who can access specific files, applications, and resources
+- Enforce security policies across many computers
+- Enable users to sign in once and access authorized resources
+
+Active Directory can get very large and very complex in regular industry use. We are going to just scratch the surface of what AD can be used for. However, what you will be doing is a foundational and very important part of what AD does - specifically, the centralization of access to individual computers and stores of data on a network.
+
 You will be running 2 VMs at once in this lab. You will likely notice some stuttering and slow down. Please be patient and do not force any VMs off without checking with your teacher.
 
 You will be asked to take screenshots along the way in this lab. It is easier to do so rather than having to go back at the end of the lab to take them. The criteria for some screenshots may not easily be replicated once you are at the end of the lab so be sure to take them when told to do so.

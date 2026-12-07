@@ -22,9 +22,11 @@ This week's lab will cover the following:
 
 The primary method to do the labs in MST100 is to use virtual machines running on VMware inside the Seneca PC Windows image. There will be a few times in this course where you will need to have two VMs turned on at once but for the most part it is best to make sure that you have only one turned on at a time so as to ensure the stability of your system. Even so, you may experience VM crashes or system lock ups from time to time as MS Windows and VMware are quite resource intensive and this can result in instability at times.
 
+Most of the time, if a VM locks up or stops responding during installation, giving it enough time will allow it come back. If it does not come back within 5 minutes or so, you can always force the VM to power off in the VMWare software. If a VM fully crashes during install, force the VM off and restart the installation process.
+
 ## Investigation 1: Installing your VMs
 
-In this investigation, you will install all 3 virutual machines using VMWare Workstation Pro on a Seneca lab computer.
+In this investigation, you will install all 3 virtual machines using VMWare Workstation Pro on a Seneca lab computer.
 
 1. Begin by logging into a Seneca lab computer and then plugging in your external hard drive (which should have your ISO files and Keys text file on it from Lab 1)
 2. Check to make sure your external hard drive is recognized by the computer by opening the File Explorer and navigating to your external hard drive.

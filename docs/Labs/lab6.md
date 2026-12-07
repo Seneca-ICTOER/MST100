@@ -517,4 +517,4 @@ The old Windows Command Line still has its uses. If you are copying or moving fi
 
 You should have 9 screenshots that you have been taking throughout this lab.
 
-Put all 9 of these screenshots into a text document and upload it to the Lab 6 Submission page in Blackboard.
+Put all 9 of these screenshots into a text document named "MST100 Lab 6" and upload it to the Lab 6 Submission page in Blackboard.

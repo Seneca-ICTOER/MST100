@@ -378,4 +378,4 @@ The last thing we are going to do is enable Remote Desktop on Server2 so that we
 
 You should have 8 screenshots that you have been taking throughout this lab.
 
-Put all 8 of these screenshots into a text document and upload it to the Lab 4 Submission page in Blackboard.
+Put all 8 of these screenshots into a text document named "MST100 Lab 4" and upload it to the Lab 4 Submission page in Blackboard.

@@ -229,4 +229,4 @@ Take the following 3 screenshots:
 - Log into Server2. Take a screenshot of the "Welcome to Windows Server 2025 Datacenter" screen.
 - Log into Client1. Go into the Windows Update window and take a screenshot that shows the "You're up to date" message.
 
-Put all 3 of these screenshots into a single text document and upload it to the Lab 2 Submission page in Blackboard.
+Put all 3 of these screenshots into a single text document named "MST100 Lab 2" and upload it to the Lab 2 Submission page in Blackboard.

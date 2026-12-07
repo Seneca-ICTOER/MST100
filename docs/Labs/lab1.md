@@ -95,8 +95,12 @@ Below this picture of the chart, you will find a link to a downloadable file of 
 
 [Download MST100 Pre Lab Chart](/files/MST100PreLabChart2025.docx)
 
-You must download this file and fill it out completely.
+You must download this file and fill it out completely. When saving the file, add your username to the end of the file (ex. MST100PreLabChart2025hheim.docx)
 
 ## Lab 1 Sign Off
 
-Upload your fully completed MST 100 Pre-Lab Chart to the Lab 1 submission page in Blackboard.
+Navigate into the "ISOs" directory on your external hard drive. Take a screenshot showing that you have downloaded both ISOs.
+
+Insert that screenshot into your MST100 Pre Lab Chart document.
+
+Upload your fully completed MST 100 Pre-Lab Chart document (including the ISO screenshot) to the Lab 1 submission page in Blackboard.

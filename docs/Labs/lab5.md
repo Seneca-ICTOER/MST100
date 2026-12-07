@@ -58,4 +58,4 @@ cd c:\
 
 ## Investigation 2 and Lab 5 Sign Off
 
-Once you have created the directory structure above, log into Blackboard and navigate to the Lab 5 Submission page. You will complete lab 5 there.
+Once you have created the directory structure above, log into Blackboard and navigate to the Lab 5 Submission page. You will complete Lab 5 there.

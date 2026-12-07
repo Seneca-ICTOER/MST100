@@ -527,4 +527,4 @@ Before moving on to lab 8, make sure you change Server1's IP settings back what 
 
 You should have 8 screenshots that you have been taking throughout this lab.
 
-Put all 8 of these screenshots into a text document and upload it to the Lab 7 Submission page in Blackboard.
+Put all 8 of these screenshots into a text document named "MST100 Lab 7" and upload it to the Lab 7 Submission page in Blackboard.

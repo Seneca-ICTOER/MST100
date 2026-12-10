@@ -35,9 +35,9 @@ You will be asked to take several screenshots for each part of this assignment.
 
 ### Part A Screenshots:
 
-1. Click the Windows icon in "A1Client", type in "name", click on "View your PC name". Take a screenshot showing the name of your new VM. Name the screenshot: **A1ClientName**
-2. Click the Windows icon in "A1Client", type in "run" and hit "Enter". Enter "winver.exe" and hit "Enter". Take a screenshot of the window that appears. Name the screenshot: **A1ClientVer**
-3. Take a screenshot showing that you created the "jdavis" user. Name the screenshot: **localuseradd**
+1. Click the Windows icon in "A1Client", type in "name", click on "View your PC name". Take a screenshot showing the name of your new VM. Name the screenshot: **A1-ClientName**
+2. Click the Windows icon in "A1Client", type in "run" and hit "Enter". Enter "winver.exe" and hit "Enter". Take a screenshot of the window that appears. Name the screenshot: **A1-ClientVer**
+3. Take a screenshot showing that you created the "jdavis" user. Name the screenshot: **A1-localuseradd**
 
 ## Part B: AD users and Groups
 
@@ -57,10 +57,10 @@ You will be asked to take several screenshots for each part of this assignment.
 
 ### Part B Screenshots:
 
-1. Take a Screenshot of Chris Johnson's profile tab. Name the screenshot: **cjohnson**
-2. Take a Screenshot of Jason Carman's profile tab. Name the screenshot: **jcarman**
-3. Take a screenshot of the OU displaying the users and DL group you created. Name the screenshot: **A1ou**
-4. Take a screenshot of the Domain Local group's "Members" tab, showing the users have been added. Name the screenshot: **A1DLgroup**
+1. Take a Screenshot of Chris Johnson's profile tab. Name the screenshot: **A1-cjohnson**
+2. Take a Screenshot of Jason Carman's profile tab. Name the screenshot: **A1-jcarman**
+3. Take a screenshot of the OU displaying the users and DL group you created. Name the screenshot: **A1-ou**
+4. Take a screenshot of the Domain Local group's "Members" tab, showing the users have been added. Name the screenshot: **A1-DLgroup**
 
 ## Part C: Add A1Client to Domain
 
@@ -80,12 +80,12 @@ You will be asked to take several screenshots for each part of this assignment.
 
 ### Part C: Screenshots:
 
-1. Open a command prompt, run "ipconfig" and take a screenshot showing the output. Name the screenshot: **A1tcpip**
-2. In the command prompt, run "ping 10.10.xxx.10" and take a screenshot showing the output. Name the screenshot: **A1ping**
-3. On A1Client, take a screenshot showing that "A1Client" has been added to the domain. Name the screenshot: **A1ClientDomain**
-4. On Server1, in the Server Manager navigate to "Tools" >> "Active Directory Users and Computers" >> "Computers". Take a screenshot that "A1Client" is now listed. Name the screenshot: **A1ClientAD**
-5. Logged in as cjohnson, take a screenshot showing you can access the "cjohnson" share. Name the screenshot: **cjohnsonshare**
-6. Logged in as jcarman, take a screenshot showing you can access the "jcarman" share. Name the screenshot: **jcarmanshare**
+1. Open a command prompt, run "ipconfig" and take a screenshot showing the output. Name the screenshot: **A1-tcpip**
+2. In the command prompt, run "ping 10.10.xxx.10" and take a screenshot showing the output. Name the screenshot: **A1-ping**
+3. On A1Client, take a screenshot showing that "A1Client" has been added to the domain. Name the screenshot: **A1-ClientDomain**
+4. On Server1, in the Server Manager navigate to "Tools" >> "Active Directory Users and Computers" >> "Computers". Take a screenshot that "A1Client" is now listed. Name the screenshot: **A1-ClientAD**
+5. Logged in as cjohnson, take a screenshot showing you can access the "cjohnson" share. Name the screenshot: **A1-cjohnsonshare**
+6. Logged in as jcarman, take a screenshot showing you can access the "jcarman" share. Name the screenshot: **A1-jcarmanshare**
 
 ## Part D: Remote Desktop
 
@@ -96,8 +96,8 @@ You will be asked to take several screenshots for each part of this assignment.
 
 ### Part D Screenshots:
 
-1. Take a screenshot of the setting you used to enable RDP on Server1. Name the screenshot: **RDPsetting**.
-2. Take a screenshot showing the RDP session from A1Client into Server1 (make sure your screenshot includes the small, gray connection bar at the top). Name the screenshot: **A1RDP**
+1. Take a screenshot of the setting you used to enable RDP on Server1. Name the screenshot: **A1-RDPsetting**.
+2. Take a screenshot showing the RDP session from A1Client into Server1 (make sure your screenshot includes the small, gray connection bar at the top). Name the screenshot: **A1-RDP**
 
 ## Submitting Practical Lab Assignment
 
@@ -105,3 +105,24 @@ You will be asked to take several screenshots for each part of this assignment.
 2. Add your name, student ID, and student number to the top of the document.
 3. Cleanly add all the screenshots you took during the assignment to the document in the same order in which they were taken.
 4. Save the file as a PDF and upload it to the "Practical Lab Submission" page in Blackboard.
+
+## Marking Rubric
+
+| Criteria / Screenshots | Mark   |
+| :--------------------- | :----- |
+| A1-ClientName          | 1      |
+| A1-ClientVer           | 2      |
+| A1-localuseradd        | 2      |
+| A1-cjohnson            | 2      |
+| A1-jcarman             | 2      |
+| A1-ou                  | 2      |
+| A1-DLgroup             | 2      |
+| A1-tcpip               | 3      |
+| A1-ping                | 3      |
+| A1-ClientDomain        | 3      |
+| A1-ClientAD            | 3      |
+| A1-cjohnsonshare       | 5      |
+| A1-jcarmanshare        | 5      |
+| A1-RDPsetting          | 2      |
+| A1-RDP                 | 3      |
+| **Total**              | **40** |
